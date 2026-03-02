@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Ma TodoList</h1>
+        
+        <div class="form-container">
+            <input type="text" id="titre" placeholder="Titre de la tâche" />
+            <textarea id="description" placeholder="Description"></textarea>
+            <button id="addBtn">Ajouter une tâche</button>
+        </div>
+
+        <div id="status" class="status"></div>
+
+        <ul id="todoList" class="todo-list">
+            <!-- Les todos seront ajoutés ici dynamiquement -->
+        </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+        "outDir": "./app/dist",
+        "target": "es2021",
+        "module": "commonjs",
+        "lib": ["es2021"],
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "noEmitOnError": false,
+        "declaration": true,
+        "moduleResolution": "node"
+    },
+    "include": [
+        "app/src/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}
+
+// Doc tsconfig
+// https://www.typescriptlang.org/tsconfig/
